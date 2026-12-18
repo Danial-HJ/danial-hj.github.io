@@ -12,6 +12,7 @@
 :root[data-mode="light"]{color-scheme:light;--bg:#FFFFFF;--ink:#18191B;--line:#18191B;--accent:#9A690D;--panel:#EDEEF0;--field:#8E9197;--btnink:#FFFFFF}
 html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:"Pagella","Palatino Linotype",Palatino,"Book Antiqua",serif;font-size:18.5px;line-height:1.55;color:var(--ink);background:var(--bg)}
+sub{line-height:0}
 img{max-width:100%}
 a{color:var(--accent);text-decoration:none}
 a:hover,.sw:hover,.btn:hover{opacity:.78}
