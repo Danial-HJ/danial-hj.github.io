@@ -38,7 +38,7 @@ h1{font-size:min(52px,calc((100vw - 332px)*0.0962));font-weight:700;line-height:
 .row{display:grid;grid-template-columns:var(--lab) 1fr;border-top:1px solid var(--line);padding:26px 0 50px}
 .row>h2{font-family:"Heros",Helvetica,Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:5px 20px 0 0}
 .about{max-width:680px}
-.about p{text-align:justify;hyphens:manual;-webkit-hyphens:manual}
+.about p,p.t,.refs p,.cv p,.contact .l>p:first-child{text-align:justify;hyphens:manual;-webkit-hyphens:manual}
 .about p+p{margin-top:12px}
 .nb{white-space:nowrap}
 .stats{display:flex;flex-wrap:wrap;gap:18px 76px}
@@ -72,9 +72,14 @@ textarea{height:104px;resize:vertical}
 .refs li,.cv li{display:grid;grid-template-columns:132px 1fr;align-items:baseline;margin-bottom:16px}
 .refs .y,.cv .y{font-family:"Heros",Helvetica,Arial,sans-serif;font-size:13.5px}
 .refs p{font-family:"LM","Latin Modern Roman",Georgia,serif;font-size:18.5px;line-height:1.42}
-.refs .n,.refs a{white-space:nowrap}
+.refs .n,.refs .d{white-space:nowrap}
 .cv .d{font-size:17px;margin-top:4px}
 .up{border-top:1px solid var(--line);padding-top:20px;text-align:right;font-family:"Heros",Helvetica,Arial,sans-serif;font-size:13px}
+@media (max-width:1119px){
+.about p,p.t,.refs p,.cv p,.contact .l>p:first-child{hyphens:auto;-webkit-hyphens:auto}
+.refs .n{white-space:normal;hyphens:manual;-webkit-hyphens:manual}
+.refs a{hyphens:none;-webkit-hyphens:none}
+}
 @media (max-width:1000px){
 .contact{grid-template-columns:1fr;gap:34px}
 }
@@ -91,7 +96,6 @@ h1{font-size:min(52px,8.6vw)}
 .lead{font-size:22px;margin-top:20px}
 .row{display:block;padding:22px 0 38px}
 .row>h2{padding:0 0 14px}
-.about p{hyphens:auto;-webkit-hyphens:auto}
 .nb{white-space:normal}
 .stats{gap:18px 28px}
 .stats b{font-size:30px}
@@ -100,7 +104,7 @@ h1{font-size:min(52px,8.6vw)}
 .pic{max-width:504px}
 .refs li{grid-template-columns:46px 1fr}
 .refs p{font-size:17px}
-.refs a{white-space:normal;overflow-wrap:anywhere}
+.refs a{word-break:break-all}
 .cv li{display:block}
 .cv .y{display:block;margin-bottom:2px}
 }
