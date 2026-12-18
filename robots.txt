@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danial-hj.github.io/sitemap.xml
